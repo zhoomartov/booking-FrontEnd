@@ -1,0 +1,33 @@
+.all-inclusive-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #28a745;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.hotel-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.rating {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.reviews {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.hotel-location {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
